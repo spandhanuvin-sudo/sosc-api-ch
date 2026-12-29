@@ -16,3 +16,10 @@ A simple Python terminal script for SOSC Challenge 2 that fetches live weather d
    2. Run the app:
    ```bash
    python main.py
+## How to Run
+1. Install `requests`:
+   ```bash
+   pip install requests
+   2. Run the app:
+   ```bash
+   python main.py
